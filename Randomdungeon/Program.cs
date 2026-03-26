@@ -36,6 +36,7 @@ namespace RandomDungeon
 
             // Mostra a Lista de Inimigos Atualmente na Arena
             // CÓDIGO AQUI a
+            Console.Write("Arena");
             
             // Repetir Batalha (Enquanto Existe Mais do que 1 Inimigo)
             while (// CÓDIGO AQUI)
